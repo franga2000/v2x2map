@@ -1,0 +1,16 @@
+[project]
+name = "v2x2map-bridge"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "paho-mqtt~=2.1",
+    "pyserial~=3.5",
+]
+
+[dependency-groups]
+dev = [
+    "pillow>=12.2.0",
+]
+wizard = [
+    "esptool~=5.3.0",
+]
